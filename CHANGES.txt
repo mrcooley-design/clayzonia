@@ -1,10 +1,12 @@
-Clayzonia – Civics Lessons: changes in this build (December 10, 2026)
+Clayzonia – Civics Lessons: changes in this build (December 10, 2026, update 2)
 
 How to upload
 Replace everything in the GitHub Pages repository with the contents of this zip. Keep the files at the top level, next to index.html. Every file loads from this same folder, and nothing comes from an outside website.
 
 Cutscenes
-- Every storyboarded clip is now in the game: the Prologue train and the clips for Chapters 1, 2, 3, 4, 5, 6, 7 and 9.
+- Every storyboarded clip is now in the game: the Prologue train and the clips for Chapters 1 through 9, plus the Finale.
+- New in this update: "The road to the nomination" opens Chapter 8, Level 2 ("The Campaign Trail"). It shows a caucus, a primary, delegates, the national convention and the general election.
+- New in this update: "Do not kneel" plays in Finale Level 1, right after the "Do not kneel" story card. Every caption uses the manuscript's exact words.
 - The Court of Review clip (Chapter 6) runs more slowly, so students have time to read each caption.
 - Students cannot skip, fast-forward or speed up a clip the first time they see it. After the first viewing, "Rewatch" and "Forward" buttons appear, and later viewings show both buttons right away.
 
@@ -32,7 +34,7 @@ Story
 - The Finale card "Do not kneel" now quotes President Reynolds in the manuscript's exact words, and its narration was re-recorded to match.
 
 Size
-- The whole folder is about 96 MB. The new 3D models and sounds add about 6 MB, and each area loads only its own pieces.
+- The whole folder is about 104 MB. The new 3D models and sounds add about 6 MB, and each area loads only its own pieces.
 - Largest files: game.js (8.2 MB), voices_core.js (6.1 MB), cut_amend.mp4 (5.9 MB), cut_islands.mp4 (4.9 MB), assets1.js (4.9 MB).
 
 Credits
