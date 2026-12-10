@@ -1,0 +1,39 @@
+Clayzonia – Civics Lessons: changes in this build (December 10, 2026)
+
+How to upload
+Replace everything in the GitHub Pages repository with the contents of this zip. Keep the files at the top level, next to index.html. Every file loads from this same folder, and nothing comes from an outside website.
+
+Cutscenes
+- Every storyboarded clip is now in the game: the Prologue train and the clips for Chapters 1, 2, 3, 4, 5, 6, 7 and 9.
+- The Court of Review clip (Chapter 6) runs more slowly, so students have time to read each caption.
+- Students cannot skip, fast-forward or speed up a clip the first time they see it. After the first viewing, "Rewatch" and "Forward" buttons appear, and later viewings show both buttons right away.
+
+Background people
+- Senators, staff, lobbyists, reporters and visitors now stand and walk in the Assembly Wing, the Executive Tower, the Court of Review, the Pressroom, the Boundary Woods, the Capitol Rotunda and the Union Line platform.
+- The main characters did not change.
+- Walkers stand still when Calm mode is on.
+
+Rebuilt places
+- Boundary Woods: there are new trees, undergrowth, stepping stones, tents and campfires, plus a walk-in City Hall with a council table, a seal, flags and a ballot box.
+- Court of Review: there are drapes, marble columns, a clock, a jury box, a bar rail with a gate, and a law library in the lobby.
+- Pressroom: the presses turn and thump, pages hang on drying lines, and a Gutenberg hand press stands in the corner.
+- Assembly Wing: visitor galleries have been added above both chambers, and the Senate desks have lids and inkwells.
+- Executive Tower: the Cabinet Room has high-backed leather chairs, a rug and lamps.
+- Capitol Rotunda (Finale): there is a curved hearing dais, a witness table and a stenographer's desk, and a glass panel in the floor looks down into the Crypt.
+- Campus: the ruined Old Hall has a brick front with ivy, a boarded door and shoring timbers. The Union Line platform has a covered canopy, a clock, benches, lamps and a yellow safety line.
+
+Sounds
+- The game has wind and birds in the woods, a crowd murmur indoors, a gavel in court, a press in the Pressroom, and new button sounds.
+- All sounds follow the volume slider and Calm mode, and they fade in and out.
+
+Story
+- The weekday names were removed from lesson dates because they did not match the calendar.
+- The April 21 card in Chapter 6 now begins with "Earlier," because it comes after the April 22 cards in Chapter 5.
+- The Finale card "Do not kneel" now quotes President Reynolds in the manuscript's exact words, and its narration was re-recorded to match.
+
+Size
+- The whole folder is about 96 MB. The new 3D models and sounds add about 6 MB, and each area loads only its own pieces.
+- Largest files: game.js (8.2 MB), voices_core.js (6.1 MB), cut_amend.mp4 (5.9 MB), cut_islands.mp4 (4.9 MB), assets1.js (4.9 MB).
+
+Credits
+- See assets/CREDITS.txt. All new models are CC0. The crowd murmur uses the Pixabay Content License, which is free to use but is not CC0.
