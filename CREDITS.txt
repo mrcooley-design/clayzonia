@@ -1,0 +1,22 @@
+Clayzonia – Civics Lessons: third-party assets
+All of these assets are released under CC0 1.0 (public domain), except the one sound marked below. No attribution is required, but we credit them gladly.
+
+3D characters (background people)
+- Ultimate Modular Men, by Quaternius (quaternius.com) – CC0
+- Ultimate Modular Women, by Quaternius (quaternius.com) – CC0
+
+Nature (Boundary Woods)
+- Ultimate Nature Pack, by Quaternius (quaternius.com) – CC0
+- Nature Kit, by Kenney (kenney.nl) – CC0
+
+Buildings and furniture
+- Medieval Village MegaKit, by Quaternius (quaternius.com) – CC0. It is used for City Hall in the Boundary Woods and for the Old Hall interior.
+- KayKit Furniture Bits, by Kay Lousberg (kaylousberg.com) – CC0. It is used in the Old Hall interior.
+- Furniture Kit, by Kenney (kenney.nl) – CC0. It is used in the Court of Review, the Pressroom, the Assembly, the Executive Tower, City Hall and the Finale hearing room.
+
+Sounds
+- Park ambiences (birds, wind), from OpenGameArt.org – CC0 (as supplied)
+- Crowd murmur: "Murmur on Ferry 1" by freesound_community, from Pixabay (Pixabay Content License: free to use, no attribution required). Note: this license is not CC0.
+- UI sounds (ok, no, chime, page, step, click) and impact sounds (gavel, stamp, door, printing press): made for this game with code, released by the game's author as CC0.
+
+The models were converted to GLB, trimmed and compressed for school Chromebooks. The cutscene videos and narration were made for this game.
